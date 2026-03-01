@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Roboto, Arial, sans-serif;
+  line-height: 30px;
+  scroll-behavior: smooth;
+}
+
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+ul {
+  list-style: none;
+}
+
+.sobre {
+  padding-left: 400px;
+  padding-right: 400px;
+}
+
+.apresentacao {
+  background-color: #111;
+  color: white;
+}
+
+.btn {
+  display: inline-block;
+  border-radius: 12px;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #0057c8;
+  color: white;
+  text-decoration: none;
+}
+
+.servicos .cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  border-radius: 12px;
+  background-color: #f4f4f4;
+  padding: 20px;
+  width: 200px;
+}
+
+.card:hover {
+  background-color: #ececec;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: auto;
+  gap: 10px;
+}
+
+input {
+  padding: 10px;
+  border-radius: 12px;
+  border: solid 1px black;
+}
+
+button {
+  border: none;
+  padding: 10px;
+  border-radius: 12px;
+  background-color: #0057c8;
+  color: white;
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  background-color: #111;
+  color: white;
+  padding: 20px;
+}
+
+@media (max-width: 1300px) {
+  .sobre {
+    padding-left: 100px;
+    padding-right: 100px;
+  }
+  .sumir {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .servicos .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+}
